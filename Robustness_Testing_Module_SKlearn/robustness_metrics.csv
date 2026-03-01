@@ -1,0 +1,4 @@
+attack,baseline_accuracy_%,accuracy_after_attack_%,accuracy_drop_%,robustness_score
+FGSM,100.0,100.0,0.0,6.67
+PGD,100.0,100.0,0.0,6.67
+Boundary,100.0,0.0,100.0,6.67
